@@ -1,5 +1,6 @@
 ---
 import Pages from '../../layouts/Pages.astro';
+import { Icon } from 'astro-icon/components';
 import apps from '../../components/apps_data.ts';
 
 const appTypes = ['Web', 'Desktop', 'Mobile'] as const;
@@ -37,15 +38,15 @@ const appTypes = ['Web', 'Desktop', 'Mobile'] as const;
                     rel="noopener noreferrer"
                     class="flex min-h-56 flex-col rounded-2xl border border-base-content/10 bg-base-200/60 p-5 transition hover:-translate-y-1 hover:border-primary/60 hover:bg-base-200"
                   >
-                    <div class="grid h-11 w-11 place-items-center rounded-xl bg-primary/10 text-lg text-primary">
-                      ◆
+                    <div class="grid h-11 w-11 place-items-center rounded-xl bg-primary/10 text-primary">
+                      <Icon name="mingcute:appstore-fill" size="22px" aria-hidden="true" />
                     </div>
                     <h3 class="mt-5 text-lg font-bold">{app.name}</h3>
                     <p class="mt-2 grow text-sm leading-6 text-base-content/70">
                       {app.description}
                     </p>
                     <span class="mt-5 text-sm font-medium text-primary">
-                      {app.url ? 'Open app' : app.downloadUrl ? 'Download app' : 'View source'} →
+                      {app.url ? 'Open app' : app.downloadUrl ? 'Download' : 'View source'} →
                     </span>
                   </a>
                 );

@@ -34,7 +34,7 @@ const sortedProjects = [...projects].sort((a, b) => {
       <h2 class="text-lg font-semibold">{sortedProjects.length} projects</h2>
       <span class="text-sm text-base-content/50">Recently active first</span>
     </div>
-    <div class="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+    <div class="grid auto-rows-fr gap-4 sm:grid-cols-2 xl:grid-cols-3">
       {
         sortedProjects.map((post) => {
           const gh = post.data.links?.github;
@@ -44,6 +44,7 @@ const sortedProjects = [...projects].sort((a, b) => {
               slug={post.id.replace(/\.(md|mdx)$/, '')}
               {...post.data}
               lifecycle={formatLifecycle(life)}
+              hasDetail={Boolean(post.body?.trim())}
             />
           );
         })
