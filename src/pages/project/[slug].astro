@@ -3,10 +3,7 @@ import Pages from '../../layouts/Pages.astro';
 import { getCollection, type CollectionEntry, render } from 'astro:content';
 import { Icon } from 'astro-icon/components';
 import ProjectIcon from '../../components/project_icon.astro';
-import {
-  fetchRepoLifecycles,
-  formatLifecycle,
-} from '../../lib/github_repo_lifecycle.ts';
+import { fetchRepoLifecycles, formatLifecycle } from '../../lib/github_repo_lifecycle.ts';
 
 export async function getStaticPaths() {
   const projects = (await getCollection('projects')).filter((p) => !p.data.draft);
@@ -32,10 +29,7 @@ const { Content } = await render(project);
 ---
 
 <Pages title={`${project.data.title} — Projects — xianii`} description={project.data.description}>
-  <a
-    href={`${import.meta.env.BASE_URL}project/`}
-    class="mb-6 inline-flex items-center gap-1 text-sm font-medium text-base-content/60 transition hover:text-primary"
-  >
+  <a href={`${import.meta.env.BASE_URL}project/`} class="btn btn-outline btn-primary mb-6 min-h-11">
     ← Back to Projects
   </a>
   <header class="mb-10 rounded-3xl border border-base-content/10 bg-base-200/60 p-6 sm:p-8">
@@ -86,7 +80,13 @@ const { Content } = await render(project);
       }
     </div>
   </header>
-  <div class="markdown-body">
-    <Content />
-  </div>
+  {
+    project.body?.trim() && (
+      <div class="rounded-3xl border border-base-content/10 bg-base-200/60 p-6 sm:p-8">
+        <div class="markdown-body">
+          <Content />
+        </div>
+      </div>
+    )
+  }
 </Pages>
