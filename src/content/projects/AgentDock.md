@@ -4,7 +4,7 @@ tags: ['golang', 'svelte', 'ai']
 links:
   github: 'https://github.com/Nigh/AgentDock'
 icon: 'mingcute:terminal-box-ai-fill'
-description: '自托管远程控制本机 AI coding agent（Cursor / Codex / Claude Code），浏览器附着终端会话'
+description: '从浏览器接入自托管的终端会话，远程操作 Codex CLI、Claude Code 或 Cursor CLI'
 ---
 
 把 Codex CLI、Claude Code 或 Cursor CLI 跑在放有代码的电脑上，就能从手机或另一台电脑的浏览器接回终端。关掉网页后会话仍在，可以稍后继续。按 [部署说明](https://github.com/Nigh/AgentDock#quick-start) 启动服务端，再连接本机客户端。本机主动连服务器，无需开放入站端口。

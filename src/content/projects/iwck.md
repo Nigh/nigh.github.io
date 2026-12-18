@@ -4,7 +4,7 @@ tags: ['autohotkey', 'gui']
 links:
   github: 'https://github.com/Nigh/I-wanna-clean-keyboard'
 icon: 'https://raw.githubusercontent.com/Nigh/I-wanna-clean-keyboard/refs/heads/master/logo/logo.png'
-description: '键盘临时冻结工具'
+description: '清洁电脑时临时屏蔽键盘和鼠标输入的 Windows 工具'
 ---
 
 擦键盘或在笔记本上摊开纸写字时，可以先用 IWCK 暂时屏蔽输入。点键盘按钮即可锁定，再点一次恢复。屏蔽鼠标时，先点鼠标按钮进入准备状态，再按 `Esc` 锁定或解锁。

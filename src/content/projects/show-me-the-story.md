@@ -5,7 +5,7 @@ links:
   github: 'https://github.com/Nigh/show-me-the-story'
 icon: 'https://raw.githubusercontent.com/Nigh/show-me-the-story/main/docs/show-me-the-story.webp'
 featured: true
-description: '自托管 AI 小说生成器：单文件 Go + Web UI，大纲到章节写作、审阅、伏笔与全书润色'
+description: '本地运行的 AI 长篇小说写作工具，支持大纲、章节审阅和伏笔管理'
 ---
 
 从 [下载页](https://github.com/Nigh/show-me-the-story/releases) 获取程序，解压启动后打开 `http://localhost:48090`，接入兼容 OpenAI 的模型服务。想试写一篇长篇小说，可以先记下人物和设定，再生成一小批章节大纲。确认大纲后逐章试写、审阅和修改，满意后再往下写。

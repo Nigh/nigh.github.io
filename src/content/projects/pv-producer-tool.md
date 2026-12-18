@@ -7,7 +7,7 @@ icon: 'https://raw.githubusercontent.com/Nigh/PV-Producer-Tool/main/public/logo.
 description: '用于 PV/MAD 视频的浏览器动态排版与视觉特效工具'
 ---
 
-在[浏览器里打开工具](https://nigh.github.io/PV-Producer-Tool/)，输入歌词或标题，选个模板就能看到动态排版效果。也可以放入自己的图片或视频背景，导入 LRC/SRT 来配合歌词时间轴。项目沿用上游的非商业许可。
+在[浏览器里打开工具](https://nigh.github.io/PV-Producer-Tool/)，输入歌词或标题，选个模板就能看到动态排版效果。也可以放入自己的图片或视频背景，导入 LRC/SRT 来配合歌词时间轴。本项目基于 [pv-tool](https://github.com/DanteAlighieri13210914/pv-tool)，沿用上游的非商业许可。
 
 ## 从模板改起
 

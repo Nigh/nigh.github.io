@@ -32,7 +32,10 @@ const { Content } = await render(project);
   <a href={`${import.meta.env.BASE_URL}project/`} class="btn btn-outline btn-primary mb-6 min-h-11">
     ← Back to Projects
   </a>
-  <header class="mb-10 rounded-3xl border border-base-content/10 bg-base-200/60 p-6 sm:p-8">
+  <header
+    data-cover={project.data.image?.[0]}
+    class="mb-10 rounded-3xl border border-base-content/10 bg-base-200/60 p-6 sm:p-8"
+  >
     <div class="flex items-start gap-5">
       <div class="grid h-16 w-16 shrink-0 place-items-center rounded-2xl bg-base-100">
         <ProjectIcon title={project.data.title} icon={project.data.icon} />
@@ -56,6 +59,7 @@ const { Content } = await render(project);
       {
         project.data.links?.github && (
           <a
+            data-repository
             href={project.data.links.github}
             target="_blank"
             rel="noopener noreferrer"

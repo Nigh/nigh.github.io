@@ -29,7 +29,9 @@ const { Content } = await render(post);
   </a>
   <article>
     <header class="mb-10 border-b border-base-content/10 pb-8">
-      <p class="text-sm text-base-content/50">{post.data.date.toISOString().slice(0, 10)}</p>
+      <time class="text-sm text-base-content/50" datetime={post.data.date.toISOString()}
+        >{post.data.date.toISOString().slice(0, 10)}</time
+      >
       <h1 class="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">{post.data.title}</h1>
       {
         post.data.description && (

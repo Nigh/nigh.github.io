@@ -1,0 +1,25 @@
+---
+import { Icon } from 'astro-icon/components';
+import Footer from './footer.astro';
+
+const row =
+  'flex min-h-11 items-center gap-3 rounded-xl px-3 text-sm text-base-content/70 transition-colors hover:bg-base-100 hover:text-base-content';
+---
+
+<div class="mt-auto shrink-0 border-t border-base-content/10 pt-2">
+  <a href="https://github.com/Nigh" target="_blank" rel="noopener noreferrer" class={row}>
+    <Icon name="mingcute:github-2-fill" size="20px" aria-hidden="true" />
+    GitHub
+  </a>
+  <a data-language class={row} translate="no">
+    <Icon name="mingcute:translate-line" size="20px" aria-hidden="true" />
+    <span>English</span>
+  </a>
+  {
+    import.meta.env.BEIAN && (
+      <div class="mt-2">
+        <Footer />
+      </div>
+    )
+  }
+</div>

@@ -4,7 +4,7 @@ tags: ['koishi', 'plugin']
 links:
   github: 'https://github.com/Nigh/forward-hime'
 icon: 'https://raw.githubusercontent.com/Nigh/forward-hime/refs/heads/main/assets/logo.png'
-description: 'Koishi 框架下的跨IM、跨群组的消息同步插件，实现在不同的通讯工具中拥有一致的消息流'
+description: '在 Koishi 中将不同平台的群组和频道编为转发组，同步组内消息'
 ---
 
 在 Koishi 插件市场搜索并安装 `forward-hime`，把需要互通的频道放进同一个转发组。其中一个频道发消息时，同组的其他频道就能收到。不同转发组互不干扰。需要跨平台回复或同步撤回时，请同时启用 Koishi 的 `cache` 服务。

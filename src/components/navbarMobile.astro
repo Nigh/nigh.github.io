@@ -1,11 +1,10 @@
 ---
 import nav from './nav_item.ts';
 import NavBtnMobile from './NavBtnMobile.astro';
-import Footer from './footer.astro';
+import NavFooter from './NavFooter.astro';
 
 const avatar = `${import.meta.env.BASE_URL}xianii.webp`;
 const pathname = Astro.url.pathname;
-const beian = import.meta.env.BEIAN;
 ---
 
 <div class="lg:hidden">
@@ -37,6 +36,7 @@ const beian = import.meta.env.BEIAN;
   <!-- Sliding drawer -->
   <aside
     id="mobile-nav-drawer"
+    inert
     class="fixed inset-y-0 right-0 flex w-72 max-w-[85%] flex-col border-l border-base-content/10 bg-base-200/95 transform translate-x-full transition-transform duration-300 shadow-xl z-50"
   >
     <div class="flex items-start justify-between gap-2 border-b border-base-content/10 p-4">
@@ -94,13 +94,7 @@ const beian = import.meta.env.BEIAN;
       }
     </nav>
 
-    {
-      beian && (
-        <div class="border-t border-base-content/10 p-4 pt-3">
-          <Footer />
-        </div>
-      )
-    }
+    <div class="p-3 pt-0"><NavFooter /></div>
   </aside>
 
   <script>
@@ -116,6 +110,7 @@ const beian = import.meta.env.BEIAN;
       function open() {
         if (!drawer) return;
         previouslyFocused = document.activeElement as HTMLElement;
+        drawer.inert = false;
         drawer.classList.remove('translate-x-full');
         if (backdrop) {
           backdrop.classList.remove('opacity-0', 'pointer-events-none');
@@ -128,6 +123,7 @@ const beian = import.meta.env.BEIAN;
 
       function close() {
         if (!drawer) return;
+        drawer.inert = true;
         drawer.classList.add('translate-x-full');
         if (backdrop) {
           backdrop.classList.add('opacity-0');

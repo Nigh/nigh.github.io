@@ -1,16 +1,15 @@
 ---
 import NavbarMobile from './navbarMobile.astro';
-import Footer from './footer.astro';
+import NavFooter from './NavFooter.astro';
 import nav from './nav_item.ts';
 
 const avatar = `${import.meta.env.BASE_URL}xianii.webp`;
 const pathname = Astro.url.pathname;
-const beian = import.meta.env.BEIAN;
 ---
 
 <aside class="hidden lg:flex fixed inset-y-0 left-0 z-30 w-64 p-5">
   <div
-    class="flex w-full flex-col rounded-3xl border border-base-content/10 bg-base-200/70 p-4 shadow-2xl backdrop-blur-xl"
+    class="flex w-full flex-col overflow-y-auto rounded-3xl border border-base-content/10 bg-base-200/70 p-4 shadow-2xl backdrop-blur-xl"
   >
     <a
       href={import.meta.env.BASE_URL}
@@ -29,7 +28,7 @@ const beian = import.meta.env.BEIAN;
       </span>
     </a>
 
-    <nav aria-label="Primary navigation" class="mt-5 space-y-1">
+    <nav aria-label="Primary navigation" class="mt-5 mb-3 space-y-1">
       {
         nav.items.map((item) => {
           const isActive =
@@ -62,18 +61,7 @@ const beian = import.meta.env.BEIAN;
       }
     </nav>
 
-    <div class="mt-auto border-t border-base-content/10 pt-4">
-      <a
-        href="https://github.com/Nigh"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="flex items-center gap-3 rounded-xl px-3 py-2 text-sm text-base-content/60 transition-colors hover:bg-base-100 hover:text-base-content"
-      >
-        <span class="font-semibold">↗</span>
-        GitHub
-      </a>
-      {beian && <div class="mt-3"><Footer /></div>}
-    </div>
+    <NavFooter />
   </div>
 </aside>
 

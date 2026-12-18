@@ -4,7 +4,7 @@ tags: ['docker', 'RaspberryPi']
 links:
   github: 'https://github.com/Nigh/pico-sdk-docker'
 icon: 'simple-icons:docker'
-description: '无痛部署可以编译 Raspberry Pi Pico 程序的 Docker 环境'
+description: '用预装 Pico SDK 的 Docker 镜像编译 Raspberry Pi Pico 固件'
 ---
 
 如果只想编译 Raspberry Pi Pico 的 UF2 固件，可以直接拉取 `xianii/pico-sdk` 镜像，再按 [示例工程](https://github.com/Nigh/pico-docker-example) 的步骤运行。镜像标签跟随官方 SDK 版本，烧录和调试需要另外准备工具。
