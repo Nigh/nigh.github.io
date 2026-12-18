@@ -5,7 +5,7 @@ links:
   github: 'https://github.com/szres/ingress-laohuangli'
   demo: 'https://laohuangli.tecnico.cc'
 icon: 'https://raw.githubusercontent.com/szres/ingress-laohuangli/main/website/static/favicon.png'
-description: '面向 Ingress 玩家的 Telegram 算命机器人（老黄历继任）'
+description: '在 Telegram 聊天中分享随 Ingress 活动变化的每日宜忌'
 ---
 
 在 Telegram 的输入框里输入 [@ingress_laohuangli_bot](https://t.me/ingress_laohuangli_bot)，就能在当前聊天里分享 Ingress 主题黄历。词条会跟着游戏里的定期活动变化。自建实例时，记得先在 BotFather 启用 inline 模式。

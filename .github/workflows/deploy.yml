@@ -5,6 +5,10 @@ on:
     branches: [master]
   workflow_dispatch:
 
+concurrency:
+  group: publish-master
+  cancel-in-progress: false
+
 permissions:
   contents: read
   pages: write
@@ -12,20 +16,48 @@ permissions:
 
 jobs:
   build:
+    if: github.ref == 'refs/heads/master'
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     env:
       PUBLIC_BASE_URL: '/'
-      PUBLIC_SITE_URL: 'https://nigh.github.io'
       # Build fetches project created/updated dates from GitHub GraphQL
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - name: Checkout your repository using git
         uses: actions/checkout@v4
-      - name: Install, build, and upload your site
-        uses: withastro/action@v6
         with:
-          # Astro 6 requires Node >=22.12.0
+          ref: master
+      - uses: actions/setup-node@v4
+        with:
           node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Translate missing text and build both languages
+        env:
+          TRANSLATION_API_KEY: ${{ secrets.TRANSLATION_API_KEY }}
+          TRANSLATION_MODEL: ${{ vars.TRANSLATION_MODEL }}
+          TRANSLATION_URL: ${{ vars.TRANSLATION_URL }}
+        run: npm run translate && npm run check:site
+      - name: Persist translations on master
+        run: |
+          git add -- i18n/en.json
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "chore: persist English translations" -- i18n/en.json
+            git push origin HEAD:master
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - name: Build tecnico.cc with the same translations
+        run: npm run build:beian && npm run check:site
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tecnico-cc
+          path: dist/
 
   deploy:
     needs: build

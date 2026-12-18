@@ -4,7 +4,7 @@ tags: ['autohotkey', 'template', 'webview']
 links:
   github: 'https://github.com/Nigh/AHK-webview-template'
 icon: 'simple-icons:autohotkey'
-description: '基于 Vite + Tailwind 的 AutoHotkey WebView 应用模板'
+description: '用 AutoHotkey v2 调用 Windows 功能，用 Vite 和 Tailwind CSS 构建 WebView 界面'
 ---
 
 用 AutoHotkey v2 写 Windows 工具时，可以从这个模板开始，把界面交给网页。模板内置消息收发、表单和控件示例，适合先跑通脚本与界面的交互。安装依赖后运行 `npm run dev` 预览，用 `npm run build` 打包成独立的 EXE。

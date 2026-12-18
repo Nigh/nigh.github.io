@@ -6,7 +6,7 @@ links:
 image:
   ['https://repository-images.githubusercontent.com/969204390/64bd5715-b653-4df4-8d4e-fd975a69fbeb']
 icon: 'simple-icons:css'
-description: '仿推特布局煎蛋夜间模式插件'
+description: '把煎蛋网改成三栏深色布局的浏览器用户脚本'
 ---
 
 JandanX 给煎蛋换上暗色三栏布局，手机上可以用折叠菜单导航。先装 Tampermonkey 或 Violentmonkey，再从 [Greasy Fork](https://greasyfork.org/en/scripts/533519-jandanx) 安装脚本。煎蛋改版后如果布局失效，可以到项目仓库反馈。

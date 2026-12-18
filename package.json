@@ -8,7 +8,9 @@
     "build:beian": "cross-env PUBLIC_BASE_URL='/' BEIAN='粤ICP备2021113313号' astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "check:site": "node scripts/check.mjs",
+    "translate": "cross-env UPDATE_TRANSLATIONS=1 astro build"
   },
   "dependencies": {
     "@astrojs/mdx": "^5.0.3",
@@ -24,6 +26,7 @@
     "@iconify-json/mingcute": "^1.2.7",
     "@iconify-json/simple-icons": "^1.2.77",
     "astro-icon": "^1.1.5",
+    "cheerio": "^1.2.0",
     "cross-env": "^10.1.0",
     "dotenv": "^17.4.1",
     "prettier": "^3.8.2",

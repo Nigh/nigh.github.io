@@ -4,7 +4,7 @@ tags: ['uptime', 'uptime-kuma']
 links:
   github: 'https://github.com/Nigh/kuma-push'
 icon: 'simple-icons:go'
-description: '一个用于自动给 uptime-kuma 服务发送心跳的 Golang package'
+description: '在 Go 服务中定时向 Uptime Kuma 的 Push 监控项发送心跳'
 ---
 
 如果 Go 服务需要定期向 Uptime Kuma 报平安，可以用这个包发送心跳。把 Push 监控项的地址交给 `kuma.New`，用 `SetInterval` 设置间隔，再调用 `Start` 开始定时推送。

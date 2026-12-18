@@ -4,7 +4,7 @@ tags: ['autohotkey', 'ahk', 'Genshin']
 links:
   github: 'https://github.com/Nigh/DoMiSo-genshin'
 icon: 'https://raw.githubusercontent.com/Nigh/DoMiSo-genshin/refs/heads/genshin/logo.png'
-description: '在游戏中根据简谱全自动演奏乐器'
+description: '读取简谱，在《原神》中自动演奏乐器'
 ---
 
 想在《原神》里自动演奏，可以从 [下载页](https://github.com/Nigh/DoMiSo-genshin/releases/latest) 获取 DoMiSo。载入曲谱后，回到游戏的演奏界面按 `F9` 开始。若发布用它创作的衍生作品，请在作品说明中注明软件来源。

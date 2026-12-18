@@ -1,0 +1,1970 @@
+{
+  "把漫画和插图排进可调整的网格，拖动换位，排好后导出 PNG。": {
+    "text": "Arrange comics and illustrations on a resizable grid, drag to reorder, and export a PNG.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "在浏览器获取 GPS 位置，将位置或状态手动发送到 APRS 网络，也可以定时发送信标。": {
+    "text": "Send your GPS position or status to APRS from a browser, manually or on a schedule.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "老黄历": {
+    "text": "Ingress Almanac",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "查看 Ingress 主题的每日宜忌，看看今天适合做些什么。": {
+    "text": "Check today's Ingress-themed suggestions for things to try or avoid.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "算子（Calcuko）": {
+    "text": "Calcuko",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "像写草稿一样分行输入公式。修改一个变量，引用它的结果会自动更新。": {
+    "text": "Write one expression per line. Change a variable and every result that depends on it updates.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "沙漏": {
+    "text": "Sandglass",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "拖动翻转二维沙漏，看细砂落下并重新堆积。手机上也可以倾斜或轻摇来控制。": {
+    "text": "Flip the 2D hourglass by dragging it, or tilt and shake your phone to move the sand.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "翼构方程": {
+    "text": "Aero Formula",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "在桌面浏览器设计一架飞机，试飞后再改，挑战滑翔距离或低空航线。": {
+    "text": "Design and test aircraft in a desktop browser, then try distance gliding or low-altitude courses.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "给歌词和标题加上动态排版，叠加图像、视频和节拍动效，预览 PV 或 MAD 的画面。": {
+    "text": "Animate lyrics and titles over images or video, sync effects to the beat and preview a music video.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "画出或点选已知的 Ingress Glyph，逐步筛出剩余序列。支持 Normal 和 Overclock。": {
+    "text": "Draw or select known Ingress glyphs to narrow down sequences in Normal or Overclock mode.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "用活动合照和口令为 Ingress First Saturday 抽奖。相同输入能复现结果，方便现场核对。": {
+    "text": "Run an Ingress First Saturday draw using a group photo and passphrase. Reuse the inputs to verify the result.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "测反应速度、瞄准和目标追踪，保存每次成绩，方便回看和比较。": {
+    "text": "Test reaction time, aim and tracking. Save scores to compare sessions.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "接入自己的 AI 模型服务，从人物设定和分批大纲开始，逐章写作、修改和导出。": {
+    "text": "Connect your model, define characters, outline in batches and write, edit and export individual chapters.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "把闲置 Android 手机变成常亮看板，集中查看 Codex、Claude 等服务的用量和重置时间。": {
+    "text": "Use a spare Android phone to track usage and reset times for Codex, Claude and other services.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "将旧 Android 手机变成常亮看板，集中查看多个 AI 平台的用量与配额": {
+    "text": "An always-on Android dashboard for AI service usage and quotas",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "找一台 Android 7.0 或更新的闲置手机，把它当作横屏用量看板。接入 Codex、Claude、Cursor 等服务后，左右滑动可以切换平台，查看各服务提供的用量、余额或重置时间。应用默认会移动画面以减轻烧屏，并在用量长时间无变化时降低亮度。安装包见": {
+    "text": "Turn a spare phone running Android 7.0 or later sideways. Swipe between Codex, Claude, Cursor and other services to check usage, balances and reset times where available. The display shifts to reduce burn-in and dims when readings stay unchanged. Get the APK from",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "接入平台": {
+    "text": "Connecting accounts",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "不同平台的接入方式不同。Codex 用设备码授权，Claude 和 Cursor 分别走各自的登录流程，DeepSeek 则用 API Key 查余额。接好后可以切换显示已用或剩余额度，也可选择纯黑 OLED 主题。": {
+    "text": "Codex uses a device code. Claude and Cursor have separate sign-in flows. DeepSeek uses an API key for balance checks. Choose between used and remaining quota, or switch to a black OLED theme.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "想看什么": {
+    "text": "Metric",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "怎么接入": {
+    "text": "Connection",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "Codex 额度": {
+    "text": "Codex quota",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "设备码授权。": {
+    "text": "Authorize with a device code.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "Claude 5 小时窗口和周用量": {
+    "text": "Claude five-hour and weekly usage",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "OAuth 登录。": {
+    "text": "Sign in with OAuth.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "DeepSeek 余额": {
+    "text": "DeepSeek balance",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "填入 API Key。": {
+    "text": "Enter an API key.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "Cursor 或 Kimi 用量": {
+    "text": "Cursor or Kimi usage",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "在浏览器里登录对应账号。": {
+    "text": "Sign in through the browser.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "如果看板显示认证、限流或网络错误，可以切到对应平台检查配置。亮度和防烧屏选项都可以在设置里调整。": {
+    "text": "For authentication, rate limit or network errors, check the affected service's settings. You can also adjust brightness and burn-in protection.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "从浏览器接入自托管的终端会话，远程操作 Codex CLI、Claude Code 或 Cursor CLI": {
+    "text": "Access self-hosted Codex CLI, Claude Code or Cursor CLI sessions from a browser",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "把 Codex CLI、Claude Code 或 Cursor CLI 跑在放有代码的电脑上，就能从手机或另一台电脑的浏览器接回终端。关掉网页后会话仍在，可以稍后继续。按": {
+    "text": "Run your agent on the computer that holds your code. Reconnect from a phone or another computer, even after closing the browser. Follow the",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "部署说明": {
+    "text": "deployment guide",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "启动服务端，再连接本机客户端。本机主动连服务器，无需开放入站端口。": {
+    "text": "to start the server and connect your local client. The client initiates the connection, so it needs no inbound port.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "AgentDock 设备与会话面板": {
+    "text": "AgentDock devices and sessions",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "从浏览器接回会话": {
+    "text": "Reattach from a browser",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "在公网机器上运行服务端，在存放代码的电脑上运行客户端。连好后，用手机或电脑打开控制台，选一台已连接的设备，再启动或接回终端。多个人共用服务时，可以各自连接自己的电脑，也可以把指定设备分享给其他用户。": {
+    "text": "Run the server on a publicly reachable host and the client on your development machine. Choose a connected device in the web console to start or resume a terminal. Users can connect their own computers or share selected devices.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "AHK自动升级模板": {
+    "text": "AHK Auto-Update Template",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "使用这个模板构建具备自动升级能力的AHK软件": {
+    "text": "Add automatic updates to AutoHotkey apps",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "给 AutoHotkey v2 应用加上自动更新。填好程序版本、脚本名和 GitHub 仓库信息，运行": {
+    "text": "Set the version, script name and GitHub repository for your AutoHotkey v2 app. Run",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "，再把生成的 ZIP 和": {
+    "text": "and attach the ZIP and",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "一起上传到 GitHub Release。应用会读取版本文件，有更新时再下载新版。": {
+    "text": "to a GitHub release. The app checks the version file before downloading an update.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "发版前核对": {
+    "text": "Release checklist",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "版本号用三段数字，例如 1.2.3。改好托盘行为后，可以先发一个测试版本，确认 Release 同时附有压缩包和版本文件。更新成功后如果需要向用户说明变化，可以在 update.ahk 中填写更新提示。": {
+    "text": "Use a three-part version such as 1.2.3. Test the tray behavior and check that both files are attached to the release. Add an optional message in update.ahk to describe changes after installation.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "AHK WebView 模板": {
+    "text": "AHK WebView Template",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "用 AutoHotkey v2 调用 Windows 功能，用 Vite 和 Tailwind CSS 构建 WebView 界面": {
+    "text": "Use AutoHotkey v2 for Windows integration and Vite with Tailwind CSS for the WebView UI",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "用 AutoHotkey v2 写 Windows 工具时，可以从这个模板开始，把界面交给网页。模板内置消息收发、表单和控件示例，适合先跑通脚本与界面的交互。安装依赖后运行": {
+    "text": "This template includes examples of messaging, forms and controls for Windows utilities. Install the dependencies and run",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "预览，用": {
+    "text": "to preview, then run",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "打包成独立的 EXE。": {
+    "text": "to build a standalone EXE.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "AHK 与网页双向通信示例": {
+    "text": "Two-way messaging between AHK and a web page",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "从示例开始": {
+    "text": "Try the examples",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "先在消息示例里试一次双向通信：网页发一段文字给 AHK，由脚本弹窗显示。再切到表单或控件页，挑一个接近自己需求的界面作为起点。调网页时可以直接看热更新结果，修改 AHK 脚本后按 F6 重载。": {
+    "text": "Send text from the page to an AHK dialog. Then use a sample form or control as a starting point. Frontend edits reload automatically. Press F6 to reload the AHK script.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "Windows 网格启动器，按快捷键打开两层应用和文件目录": {
+    "text": "A Windows hotkey launcher with a two-level grid of apps and files",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "把常用程序或文件整理到一个文件夹里，再从托盘菜单的 Setup 选择这个目录并设置快捷键。按快捷键就能打开启动面板，按": {
+    "text": "Collect shortcuts and files in a folder. Select it in Setup from the tray and assign a hotkey. Use the hotkey to open the panel and",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "收起。AHKO 会读取两层目录，每层最多显示 16 项。": {
+    "text": "to close it. Each of the two directory levels shows up to 16 items.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "AHKO 网格启动面板": {
+    "text": "AHKO launcher grid",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "配置启动面板": {
+    "text": "Configure the launcher",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "从托盘打开 Setup，选择显示器和全屏模式，也可以让启动器随 Windows 启动。": {
+    "text": "Open Setup from the tray to choose a monitor, enable full screen or start AHKO with Windows.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "AHKO 的目录、快捷键和显示设置": {
+    "text": "AHKO folder, hotkey and display settings",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "Android APRS-IS GPS 信标发送工具，支持定时信标与后台发送": {
+    "text": "Scheduled and background APRS-IS GPS beacons on Android",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "APRS-TX 是面向业余无线电操作员的 Android 应用，支持 Android 9 及以上版本。手机可直接连接 APRS-IS，把 GPS 位置和电台状态发出去。可以临时发一次，也可以在出发前开始定时发送，锁屏后继续运行。": {
+    "text": "APRS-TX lets amateur radio operators on Android 9 and later send GPS positions and station status directly to APRS-IS. Send once or schedule beacons before leaving and keep transmitting with the screen locked.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "发送位置": {
+    "text": "Send your position",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "在设置里填好呼号和 APRS-IS 通行码，按需要填写状态或备注。开启定位后，回首页试一次单次发送，失败时可以从首页打开日志查看原因。想一路发送信标，可以启用定时模式，最短间隔为 30 秒。运行时首页会显示下次定位检查时间，也可以随时停止。": {
+    "text": "Enter your callsign and APRS-IS passcode in settings. Add a status or comment if needed. Enable location and try a single transmission from the home screen. Check the log if it fails. The shortest interval is 30 seconds. The home screen shows the next location check and lets you stop at any time.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "查看轨迹和暂停发送": {
+    "text": "Review tracks and pause transmissions",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "地图会显示手机记录的定位点。橙环表示 APRS 发送成功，蓝环表示至少一个 Webhook 接收成功，同一个点可以同时有两种标记。只打开地图不会向 Webhook 上报。": {
+    "text": "The map marks recorded positions. Orange rings indicate APRS success and blue rings indicate delivery to at least one webhook. A point can have both. Opening the map alone sends no webhook.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "可在设置中添加停发区，并在地图上查看，例如住处附近。进入停发区会阻止 APRS 发送，但启用的 Webhook 仍可能收到位置。如果也想暂停向自己的服务器上报，请关闭相应的 Webhook 开关。": {
+    "text": "Define exclusion zones around places such as your home and review them on the map. Zones stop APRS transmissions. Enabled webhooks may still receive your position. Disable each webhook separately to stop those reports.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "断网记录与自动启停": {
+    "text": "Offline records and automatic start",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "可以添加多个 HTTPS Webhook，逐个测试和启用。断网时，定时记录的定位点会留在手机上，联网后补传。关闭某个目标会暂停它的补传，重新开启后继续。": {
+    "text": "Add, test and enable multiple HTTPS webhooks individually. Scheduled positions stay on the phone while offline and upload on reconnection. Disabling a destination pauses its queue until re-enabled.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "也可以让应用在 Wi-Fi 断开后自动开始发送、重连后停止。自动启动需要精确定位、后台定位权限，并把应用排除在电池优化之外。手机重启或强行停止应用后，需要重新打开应用。": {
+    "text": "Optionally start when Wi-Fi disconnects and stop on reconnection. This requires precise location, background location permission and a battery optimization exemption. Reopen the app after a reboot or force stop.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "可编写多行公式、变量和依赖表达式的跨平台计算器": {
+    "text": "A cross-platform calculator with multiline formulas, variables and dependent expressions",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "打开算子": {
+    "text": "Open Calcuko",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "，像写草稿一样把公式分行写下来。比如第一行写": {
+    "text": "and enter one expression per line. Try",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "，下一行写": {
+    "text": "followed by",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "，改动原价后折后价会一起更新。计算内容保存在本机，也可以把算子安装为离线应用。": {
+    "text": "and change the original price to update the discounted price. Worksheets stay on your device. You can install Calcuko for offline use.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "算子公式与实时结果界面": {
+    "text": "Calcuko formulas and live results",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "试一份带单位的草稿": {
+    "text": "Try a worksheet with units",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "做物理量计算时，可以打开顶部的单位开关，让算子检查量纲或转换单位。公式多起来以后，可以用以 // 开头的独立行写注释。矩阵结果会按表格显示，查看小数或颜色时也可以调整结果格式。": {
+    "text": "Enable units to check dimensions and convert quantities. Start a separate line with // to add a comment. Matrices appear as tables. You can also adjust decimal and color formatting.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "将文件和目录名中的中日韩文字批量转为罗马字母": {
+    "text": "Romanize Chinese, Japanese and Korean file and folder names in batches",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "批量把文件和目录名里的中日韩字符转成罗马字母，保留文件扩展名。从": {
+    "text": "Rename CJK files and folders while preserving extensions. Visit the",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "下载页": {
+    "text": "download page",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "获取对应系统的命令行工具。建议先加": {
+    "text": "for your platform's CLI. Add",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "预览改名结果，确认后再正式运行。": {
+    "text": "to preview the changes before applying them.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "命令行批量改名演示": {
+    "text": "Batch rename demonstration",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "改名前先看一遍": {
+    "text": "Preview the new names",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "例如运行": {
+    "text": "Run",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "，确认预览后去掉": {
+    "text": "then remove",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "再执行。分隔符默认是连字符，也可以用": {
+    "text": "and run again after checking the preview. The default separator is a hyphen. Use",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "指定。工具会跳过隐藏项和无需改动的名称。": {
+    "text": "to change it. Hidden items and unchanged names are skipped.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "次元克赛马": {
+    "text": "CYKSM",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "用 Real-ESRGAN 的动漫模型放大小尺寸插画，支持左右对照和复制结果": {
+    "text": "Upscale small illustrations with the Real-ESRGAN anime model and compare or copy the result",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "把小尺寸动漫图拖到左边，点按钮放大，结果会出现在右侧。把鼠标移到结果上就能复制或另存。模型更适合动漫图，拿照片试可能效果一般，源图太大也可能超出显存。": {
+    "text": "Drop a small anime illustration on the left and click to upscale. Hover over the result on the right to copy or save it. Photos may work poorly and large images can exhaust GPU memory.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "放大前后的动漫图片对比": {
+    "text": "Anime illustration before and after upscaling",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "Discord反广告机器人": {
+    "text": "Discord Ad Bait Bot",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "一个在 Discord 上使用蜜罐封禁广告的机器人": {
+    "text": "A Discord moderation bot that bans accounts posting in a honeypot channel",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "给 Discord 服务器设一个诱饵频道，有账号在里面发消息时，机器人会封禁该账号并清理其近期消息。建议选普通成员不会误发消息的频道。给机器人相应的管理权限，在": {
+    "text": "Choose a channel where members are unlikely to post by mistake. Posting there triggers a ban and recent message cleanup. Grant moderation permissions, open",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "填好令牌和频道 ID，再用": {
+    "text": "to set the token and channel ID, then run",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "启动。": {
+    "text": "to start.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "部署后检查": {
+    "text": "Deployment checks",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "除了诱饵频道，可以单独配置日志频道，方便回看机器人的操作。上线前检查它在公共频道里的读取、发送和删除权限，以及封禁成员的权限。诱饵频道会触发真实封禁，安排测试时请使用测试账号。": {
+    "text": "Configure a separate log channel. Check read, send, delete and ban permissions before going live. Use a test account because posting in the bait channel triggers an actual ban.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "自动弹琴人偶": {
+    "text": "DoMiSo for Genshin Impact",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "读取简谱，在《原神》中自动演奏乐器": {
+    "text": "Play numbered musical scores automatically in Genshin Impact",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "想在《原神》里自动演奏，可以从": {
+    "text": "Visit the",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "获取 DoMiSo。载入曲谱后，回到游戏的演奏界面按": {
+    "text": "to get DoMiSo. Load a score, switch to the instrument in the game and press",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "开始。若发布用它创作的衍生作品，请在作品说明中注明软件来源。": {
+    "text": "to start. Credit the software when publishing derivative works.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "DoMiSo 曲谱与演奏界面": {
+    "text": "DoMiSo score and playback controls",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "准备曲谱": {
+    "text": "Prepare a score",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "曲谱可以用一行连续的等号隔开说明和正文，分隔线以上只显示、不演奏。想自己整理曲谱，可以参照": {
+    "text": "Separate notes from the score with a line of equals signs. Text above it is displayed but never played. See the",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "曲谱语法": {
+    "text": "score syntax",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "。状态栏会显示总音符数和游戏里可演奏的音符数。": {
+    "text": "for details. The status bar counts total and playable notes.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "转发姬": {
+    "text": "Forward Hime",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "在 Koishi 中将不同平台的群组和频道编为转发组，同步组内消息": {
+    "text": "Sync messages between groups and channels across platforms with Koishi",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "在 Koishi 插件市场搜索并安装": {
+    "text": "In the Koishi marketplace, install",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "，把需要互通的频道放进同一个转发组。其中一个频道发消息时，同组的其他频道就能收到。不同转发组互不干扰。需要跨平台回复或同步撤回时，请同时启用 Koishi 的": {
+    "text": "and put channels in a forwarding group. Each message goes to the other channels in that group. Groups operate independently. For cross-platform replies or synchronized recalls, enable Koishi's",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "服务。": {
+    "text": "service.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "配置一组互通频道": {
+    "text": "Connect channels",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "为每个节点填写平台、群或频道 ID 和用于收发的机器人 ID。比如把一个 QQ 群和一个 KOOK 频道放进同一组，再从两边各发一条消息，确认互相能收到。": {
+    "text": "Set the platform, group or channel ID and bot ID for each endpoint. For example, link a QQ group to a KOOK channel and send a message from each side to verify delivery.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "转发姬的跨群消息示例": {
+    "text": "Forward Hime relaying a group message",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "媒体和撤回": {
+    "text": "Media and recalls",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "媒体可由插件下载后再转发，遇到平台限制时会走降级路径。图片中转可设置压缩门限，默认超过 2 MiB 的静态图片会尝试压到 1 MiB 以内，动画会保留原格式。消息编辑暂不支持同步，撤回能否同步取决于源平台是否提供删除事件。": {
+    "text": "The plugin can download and relay media with fallbacks for platform limits. By default it tries to compress still images over 2 MiB to under 1 MiB and keeps animations intact. Edits are unsupported. Recalls depend on deletion events from the source platform.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "原神钓鱼自动人偶": {
+    "text": "Genshin Fishing Automata",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "根据游戏画面识别钓鱼状态的 Windows 自动钓鱼工具": {
+    "text": "A Windows fishing assistant that reads the Genshin Impact game screen",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "这个 Windows 工具通过识别《原神》的钓鱼画面辅助自动钓鱼。从": {
+    "text": "This Windows tool automates fishing using screen recognition. Visit the",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "获取压缩包，解压后运行 EXE。开始前可以对照": {
+    "text": "to get the archive, extract it and run the EXE. See the",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "用法说明": {
+    "text": "instructions",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "检查游戏画面设置。": {
+    "text": "for game display settings.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "运行前检查": {
+    "text": "Before you run it",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "工具依赖画面识别，分辨率和画面设置会影响表现。建议按 README 的兼容表设置后，再用": {
+    "text": "Resolution and display settings affect recognition. Check the compatibility table in the README and follow the",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "操作演示": {
+    "text": "video demonstration",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "对照操作。更新前先退出旧版，如果窗口已关但程序还在运行，可以从系统托盘退出。": {
+    "text": "for setup. Quit the previous version before updating, using the tray if the window is closed.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "在浏览器中设计飞机并挑战不同飞行任务的 3D 游戏": {
+    "text": "A 3D browser game for designing aircraft and flying challenges",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "用桌面浏览器": {
+    "text": "In a desktop browser,",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "打开翼构方程": {
+    "text": "open Aero Formula",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "，设计一架飞机，试飞后再回头改。可以造无动力飞机挑战滑翔距离，也能驾驶常规飞机穿越山谷检查点，挑战用时或低空飞行得分。": {
+    "text": "to build, test and refine an aircraft. Try a glider for distance or fly a powered plane through valley checkpoints for time or low-altitude scores.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "从设计到试飞": {
+    "text": "From design to flight",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "从系统飞机起步，在工坊点选机身、主翼或尾翼，拖动控制点修改形状。材料会影响重量和强度，有效的设计也要靠试飞确认是否稳定。进入飞行后按空格开始，用 W/S 控制俯仰，A/D 控制滚转。满意的设计可以保存在机库，也可导出 JSON，清理浏览器数据前记得备份。": {
+    "text": "Start with a stock aircraft. Select the fuselage, wings or tail in the workshop and drag control points to reshape them. Materials affect weight and strength. Test stability in flight. Press Space to start, W/S for pitch and A/D for roll. Save designs in the hangar or export JSON before clearing browser data.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "选一条赛道": {
+    "text": "Choose a course",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "挑战": {
+    "text": "Challenge",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "飞法": {
+    "text": "Objective",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "从湖边平台出发，驾驶无动力飞机尽量滑得远。": {
+    "text": "Launch an unpowered aircraft from a lakeside platform and glide as far as possible.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "山地下降": {
+    "text": "Mountain descent",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "穿过山谷与废墟里的 30 个检查点，比谁用时更短。": {
+    "text": "Race through 30 checkpoints in valleys and ruins.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "低空飞行": {
+    "text": "Low flight",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "从跑道起飞，沿河谷通过 30 个检查点，兼顾飞行高度和用时。": {
+    "text": "Take off from a runway and pass 30 river valley checkpoints while balancing altitude and time.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "完成挑战后可以回放最近一次飞行，也能把录像导出为 JSON。想和过去的成绩比较，可以在开飞前选一份兼容的幽灵回放。": {
+    "text": "Replay the latest flight or export it as JSON. Select a compatible ghost replay before takeoff to compare runs.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "离线预测 Ingress Glyph 序列，支持普通和 Overclock 模式": {
+    "text": "Predict Ingress glyph sequences offline in Normal and Overclock modes",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "打开预测工具": {
+    "text": "Open the predictor",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "，选择 Normal 或 Overclock，再选符号个数。按顺序画出或点选已知 Glyph，应用会逐步缩小候选序列。页面支持离线使用。": {
+    "text": "and choose Normal or Overclock and the number of glyphs. Draw or select known glyphs in order to narrow the candidates. Works offline.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "候选多时怎么输入": {
+    "text": "Handling many candidates",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "候选符号较少时直接点选，较多时可以在六边形上画出轮廓，由工具找最接近的 Glyph。每输入一个符号，工具就按它在序列里的位置继续筛选，候选只剩一条时就会给出结果。": {
+    "text": "Tap a glyph from a short list or draw on the hexagon for a closest match. Each position filters the sequences until only one remains.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "用一枚按键输入摩斯码的蓝牙键盘": {
+    "text": "A single-key Bluetooth keyboard for Morse code input",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "HAMKey Lite 是一个单键蓝牙键盘，适合想用摩斯码输入的玩家和业余无线电爱好者。上手前可到": {
+    "text": "HAMKey Lite is a one-button Bluetooth keyboard for Morse enthusiasts and amateur radio operators. See the",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "Lite 固件仓库": {
+    "text": "Lite firmware repository",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "查看操作说明。": {
+    "text": "for operating instructions.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "HAMKey Lite 单键蓝牙键盘实物": {
+    "text": "HAMKey Lite single-key Bluetooth keyboard",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "AHK自动升级模板 on GitHub": {
+    "text": "AHK Auto-Update Template on GitHub",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "AHK WebView 模板 on GitHub": {
+    "text": "AHK WebView Template on GitHub",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "算子（Calcuko） on GitHub": {
+    "text": "Calcuko on GitHub",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "次元克赛马 on GitHub": {
+    "text": "CYKSM on GitHub",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "Discord反广告机器人 on GitHub": {
+    "text": "Discord Ad Bait Bot on GitHub",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "自动弹琴人偶 on GitHub": {
+    "text": "DoMiSo on GitHub",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "转发姬 on GitHub": {
+    "text": "Forward Hime on GitHub",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "原神钓鱼自动人偶 on GitHub": {
+    "text": "Genshin Fishing Automata on GitHub",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "翼构方程 on GitHub": {
+    "text": "Aero Formula on GitHub",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "生成可自定义姓名、地点与阵营的双色 Ingress 3D 打印卡牌": {
+    "text": "Generate a two-color 3D-printable Ingress card with a custom name, location and faction",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "Ingress 老黄历": {
+    "text": "Ingress Almanac",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "在 Telegram 聊天中分享随 Ingress 活动变化的每日宜忌": {
+    "text": "Share daily recommendations tied to Ingress events in Telegram chats",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "Ingress 老黄历 on GitHub": {
+    "text": "Ingress Almanac on GitHub",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "清洁电脑时临时屏蔽键盘和鼠标输入的 Windows 工具": {
+    "text": "Temporarily block keyboard and mouse input on Windows while cleaning",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "把煎蛋网改成三栏深色布局的浏览器用户脚本": {
+    "text": "A userscript that gives Jandan a dark three-column layout",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "在浏览器本地查看 KiCad 原理图和 PCB，支持图层检查、布局回放与图像导出": {
+    "text": "Inspect local KiCad schematics and PCBs, replay layouts and export board images in a browser",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "在 Go 服务中定时向 Uptime Kuma 的 Push 监控项发送心跳": {
+    "text": "Send periodic heartbeats from Go services to Uptime Kuma push monitors",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "让原神风物之弦更好弹的辅助工具": {
+    "text": "A keyboard mapping tool for the Windsong Lyre in Genshin Impact",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "SyncRateBench 的旧项目名，原仓库现已跳转到新版": {
+    "text": "The former name of SyncRateBench. The original repository redirects to its successor.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "用预装 Pico SDK 的 Docker 镜像编译 Raspberry Pi Pico 固件": {
+    "text": "Build Raspberry Pi Pico firmware with a Docker image that includes the Pico SDK",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "在 Windows 上按住鼠标或空格键切换两张图片，按高度对齐并查看 EXIF": {
+    "text": "Switch between height-aligned photos with the mouse or space bar and inspect EXIF data on Windows",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "图片批量转C数组": {
+    "text": "Picture to Array",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "将图片批量转换为 C 数组，供嵌入式图形界面使用": {
+    "text": "Convert batches of images to C arrays for embedded graphics",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "图片批量转C数组 on GitHub": {
+    "text": "Picture to Array on GitHub",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "用于 PV/MAD 视频的浏览器动态排版与视觉特效工具": {
+    "text": "Browser-based kinetic typography and visual effects for music videos",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "在 Linux 终端收发和分析 CAN 帧，支持 SocketCAN、PCAN 和 SLCAN": {
+    "text": "Send, receive and analyze CAN frames in a Linux terminal via SocketCAN, PCAN or SLCAN",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "Reed-Solomon 纠删码加密备份工具，支持 GUI 与 CLI": {
+    "text": "Reed-Solomon backups with optional encryption, a GUI and a CLI",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "可随手机倾斜交互的三维沙漏模拟": {
+    "text": "A 3D hourglass simulation that responds to phone tilt",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "沙漏 on GitHub": {
+    "text": "Sandglass on GitHub",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "本地运行的 AI 长篇小说写作工具，支持大纲、章节审阅和伏笔管理": {
+    "text": "A local AI novel-writing app with outlines, chapter reviews and foreshadowing tracking",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "通过 Telegram Webhook 记录群事件，在网页面板查看广告线索和集中入群提醒": {
+    "text": "Log Telegram group events via webhook and review spam signals and join alerts in a web dashboard",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "批量字幕偏移": {
+    "text": "Subtitle Time Shifter",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "批量处理字幕时间轴偏移，支持正则匹配字幕内容选定时间窗口调整": {
+    "text": "Batch-shift subtitles by time range or regular expression",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "批量字幕偏移 on GitHub": {
+    "text": "Subtitle Time Shifter on GitHub",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "面向 Windows、Linux 与 macOS 的反应、瞄准和追踪基准测试": {
+    "text": "Reaction, aim and tracking benchmarks for Windows, Linux and macOS",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "使用 TCS3200 与 RP2040-Zero 测量屏幕颜色和变化延迟，包含固件、上位机、外壳与 PCB": {
+    "text": "Measure screen color and transition delays with a TCS3200 and RP2040-Zero. Includes firmware, host software, enclosure and PCB.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "TG inline消息限制机器人": {
+    "text": "Telegram Inline Limiter",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "一个在 Telegram 中限制 inline 消息频率的机器人": {
+    "text": "Limit the rate of inline messages in Telegram groups",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "TG inline消息限制机器人 on GitHub": {
+    "text": "Telegram Inline Limiter on GitHub",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "想打印一张自己的 Ingress 名片，可以用 MakerWorld 参数化编辑器或支持": {
+    "text": "Use MakerWorld's parametric editor or a version of OpenSCAD supporting",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "的 OpenSCAD 打开仓库里的": {
+    "text": "to open the repository's",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "。填入姓名、地点和阵营，调整字体与颜色，再导出多零件 3MF 或分别导出两个 STL，导入切片器分配耗材。": {
+    "text": "file. Enter your name, location and faction, then adjust fonts and colors. Export a multipart 3MF or two STL files and assign materials in your slicer.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "Resistance 和 Enlightened 两种卡片预览": {
+    "text": "Resistance and Enlightened card previews",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "打印前检查": {
+    "text": "Before printing",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "卡面是 63 × 88 毫米。名字太长导致生成报错时，可以缩短文字或减小字间距，也要确认字体包含所用字符。切片时确认底板和装饰件位置一致、底面都在 Z=0，然后为两部分分别分配耗材。": {
+    "text": "The card measures 63 × 88 mm. Shorten long names or reduce spacing if generation fails. Check glyph coverage, align both parts at Z=0 and assign separate materials.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "在 Telegram 的输入框里输入": {
+    "text": "In Telegram, type",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "，就能在当前聊天里分享 Ingress 主题黄历。词条会跟着游戏里的定期活动变化。自建实例时，记得先在 BotFather 启用 inline 模式。": {
+    "text": "to share an Ingress almanac entry in the current chat. Entries change with recurring events. Enable inline mode in BotFather for self-hosted instances.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "自建实例": {
+    "text": "Self-hosting",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "按": {
+    "text": "Follow the",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "部署文档": {
+    "text": "deployment documentation",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "配置并启动服务，再到网页后台填写 Telegram Bot Token。项目也提供 API，可以用来接入自己的页面。若要启用 AI 生成，按文档配置模型服务。": {
+    "text": "to start the service, then enter the Telegram bot token in the web dashboard. Use the API for integration or configure a model for optional AI generation.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "擦键盘或在笔记本上摊开纸写字时，可以先用 IWCK 暂时屏蔽输入。点键盘按钮即可锁定，再点一次恢复。屏蔽鼠标时，先点鼠标按钮进入准备状态，再按": {
+    "text": "Click the keyboard button before cleaning or writing on your laptop, then click again to restore input. For the mouse, click its button to arm the lock and press",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "锁定或解锁。": {
+    "text": "to lock or unlock.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "IWCK 界面": {
+    "text": "IWCK controls",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "用完怎么退出": {
+    "text": "Restoring input",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "只需要清理键盘时，用键盘锁即可。要擦鼠标时，进入准备状态后按 Esc，清理完再按一次恢复。开始前可以先试一遍解锁动作，确认自己知道如何恢复输入。": {
+    "text": "For keyboard cleaning, use only the keyboard lock. For the mouse, press Esc after arming and again to release. Practice unlocking before cleaning.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "JandanX 给煎蛋换上暗色三栏布局，手机上可以用折叠菜单导航。先装 Tampermonkey 或 Violentmonkey，再从": {
+    "text": "JandanX gives Jandan a dark three-column layout with a collapsible mobile menu. Install Tampermonkey or Violentmonkey, then visit",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "安装脚本。煎蛋改版后如果布局失效，可以到项目仓库反馈。": {
+    "text": "to install the script. Report layout issues after site changes in the repository.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "JandanX 三栏暗色布局": {
+    "text": "JandanX dark three-column layout",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "装好后会看到什么": {
+    "text": "After installation",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "桌面端分成导航、主内容和侧栏，窄屏时导航收进菜单。脚本也会统一分页和 OO/XX 按钮的外观。安装后刷新煎蛋页面即可看到效果。": {
+    "text": "Refresh Jandan to see navigation, content and a sidebar. On narrow screens the navigation folds into a menu. Pagination and OO/XX buttons also share the new styling.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "打开 kinvas": {
+    "text": "Open kinvas",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "，在浏览器里查看本地 KiCad 原理图和 PCB，文件无需上传。看板子时可以切换图层、回放布局过程或导出图片。想把查看器嵌进自己的项目页面，可以参考": {
+    "text": "to view local KiCad schematics and PCBs without uploading files. Toggle layers, replay board layouts or export images. For embedding examples, see the",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "文档": {
+    "text": "documentation",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "项目来源": {
+    "text": "Project origins",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "kinvas 从": {
+    "text": "kinvas is a fork of",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "分支而来，按 MIT 许可发布。独立查看器适合本地检查设计，嵌入模式则可以让读者直接在文档中查看电路。": {
+    "text": "released under the MIT license. Use the standalone viewer for local checks or embed interactive circuits in documentation.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "如果 Go 服务需要定期向 Uptime Kuma 报平安，可以用这个包发送心跳。把 Push 监控项的地址交给": {
+    "text": "Send periodic heartbeats from a Go service to Uptime Kuma. Pass the push monitor URL to",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "，用": {
+    "text": "and use",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "设置间隔，再调用": {
+    "text": "to set the interval. Call",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "开始定时推送。": {
+    "text": "to start sending.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "接入现有服务": {
+    "text": "Integrating a service",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "先在 Uptime Kuma 建一个 Push 监控项，复制它生成的推送地址。把发送间隔设为短于监控项的超时时间，然后在 Go 服务启动时开始发送。仓库 README 有可直接对照的 Go 示例。": {
+    "text": "Create a push monitor in Uptime Kuma and copy its URL. Choose an interval shorter than the timeout and start sending when the Go service starts. The README includes a Go example.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "打开《原神》的演奏界面后，LyreMaster 会把你按下的键映射到谱面上的音符。普通模式可以单键触发和弦，硬核模式则要按下与和弦音符同样多的键。可从": {
+    "text": "LyreMaster maps keystrokes to notes in Genshin Impact. Normal mode plays chords with one key. Hardcore mode requires as many keys as notes. Visit the",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "获取，离开演奏界面前记得关闭映射。发布衍生作品时，请在说明中注明软件来源。": {
+    "text": "to install it. Turn off mapping before leaving the instrument screen. Credit the software in published derivative works.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "LyreMaster 曲谱界面": {
+    "text": "LyreMaster score view",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "曲谱怎么写": {
+    "text": "Writing a score",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "单个字母代表一个音，半角括号里的一组字母代表一个和弦。可以先找一段短谱试弹，确认映射开关和模式符合习惯，再切换到整首曲子。": {
+    "text": "Each letter represents one note. Group letters in parentheses for a chord. Test a short passage to check the mapping and mode before playing a full piece.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "Neko Benchmark 的仓库现在指向 SyncRateBench。想继续测反应速度、瞄准和追踪，可以从": {
+    "text": "The Neko Benchmark repository now redirects to SyncRateBench. For reaction, aim and tracking tests, visit the",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "SyncRateBench 下载页": {
+    "text": "SyncRateBench download page",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "获取新版，解压后从应用菜单选择测试。": {
+    "text": "and extract the latest release, then select a test from the menu.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "新版怎么上手": {
+    "text": "Getting started with the new version",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "可以单独测一种项目，也可以完成五种测试后保存一整次记录。项目和计分方式见本站的": {
+    "text": "Run a single test or finish all five to save a session. For scoring details, see the",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "SyncRateBench 详情": {
+    "text": "SyncRateBench project page",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "如果只想编译 Raspberry Pi Pico 的 UF2 固件，可以直接拉取": {
+    "text": "To build UF2 firmware for Raspberry Pi Pico, pull the",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "镜像，再按": {
+    "text": "image and follow the",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "示例工程": {
+    "text": "example project",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "的步骤运行。镜像标签跟随官方 SDK 版本，烧录和调试需要另外准备工具。": {
+    "text": "instructions. Tags follow official SDK versions. Flashing and debugging require separate tools.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "怎么选镜像版本": {
+    "text": "Choosing a version",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "想让团队或 CI 使用同一个编译环境，可以选定 SDK 版本标签。需要跟随镜像发布版本时可用 latest。如果自己构建镜像，也要让 picotool 标签和 SDK 版本匹配。": {
+    "text": "Pin the SDK tag for consistent team and CI builds. Use latest to follow releases. For custom builds, match the picotool tag to the SDK version.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "从": {
+    "text": "Visit the",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "获取 Windows 版，解压运行。拖入两张图后，它们默认按高度对齐。按住再松开鼠标，或按空格，可以在两张图之间来回切换。底部会显示尺寸、文件大小和 EXIF 信息，方便对照。": {
+    "text": "for the Windows build. Extract and launch it, then drop two images onto the window. They align by height. Hold and release the mouse or press Space to switch. Dimensions, file size and EXIF data appear below.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "常用操作": {
+    "text": "Shortcuts",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "按 S 交换两张图，按 Esc 或 Ctrl+W 关闭或隐藏窗口。经常要对比截图时，可以在托盘设置里开启后台运行，再用 Ctrl+Q 唤起对比。也可以直接把图片拖到 EXE 上打开。": {
+    "text": "Press S to swap images, Esc or Ctrl+W to close or hide. Enable background mode in the tray to bring up comparison with Ctrl+Q. Drop images directly onto the EXE to open them.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "用": {
+    "text": "Use",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "指定图片目录、用": {
+    "text": "for the image directory and",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "指定输出目录，工具会批量生成 C 数组。通过": {
+    "text": "for the output directory. To generate C arrays, use",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "可选择单色、RGB565 或 RGB888。想把同一组图片导出到一个数组里，可以在文件夹名中加入": {
+    "text": "to select monochrome, RGB565 or RGB888. To combine images in one array, include the following marker in the folder name:",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "选输出格式": {
+    "text": "Output formats",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "单色有三种取值方式，可以按透明度、黑色或白色判断像素是否置 1。彩色图可以按目标设备选 16 位 RGB565 或 24 位 RGB888。工具会跳过以点号或下划线开头的文件。": {
+    "text": "Set monochrome pixels based on transparency, black or white. For color, choose 16-bit RGB565 or 24-bit RGB888. Files beginning with a dot or underscore are skipped.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "在": {
+    "text": "Try the",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "浏览器里打开工具": {
+    "text": "browser editor",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "，输入歌词或标题，选个模板就能看到动态排版效果。也可以放入自己的图片或视频背景，导入 LRC/SRT 来配合歌词时间轴。本项目基于": {
+    "text": "with a lyric or title and a template. Add a photo or video background and import LRC or SRT timing. This project is based on",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "，沿用上游的非商业许可。": {
+    "text": "and retains its non-commercial license.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "从模板改起": {
+    "text": "Customizing a template",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "先选一个接近想要效果的模板，再换背景和文字。想让画面跟着节拍变化，可以设定 BPM 后调整动效。需要和别人共享配置时，可以导出模板分享码，对方导入后就能继续改。": {
+    "text": "Choose a similar template, replace the background and text and set BPM for beat effects. Export a template code for others to import and edit.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "在 Linux 终端里查看 CAN 总线帧，支持 SocketCAN、PCAN 和 SLCAN。发送页支持自定义帧 ID 和数据，使用 CAN FD 时可配置数据比特率和采样点。安装依赖后，在仓库目录运行": {
+    "text": "Inspect CAN frames in a Linux terminal using SocketCAN, PCAN or SLCAN. Set the frame ID and payload, plus data bitrate and sample point for CAN FD. Install the dependencies, then run this in the repository:",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "排查某个信号的变化": {
+    "text": "Tracing a signal",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "按空格连接接口后，先看实时流，找到目标帧的 CAN ID。切到最新帧视图后，每个 ID 只占一行，便于对照操作前后的数据。统计页同时显示收发计数、错误和帧率。": {
+    "text": "Press Space to connect. Find the CAN ID in the live stream, then switch to the latest-frame view. Each ID occupies one row so you can compare values before and after an action. Statistics include RX/TX counts, errors and frame rate.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "把一份文件拆成几份，分开放在硬盘或网盘上。例如设置为 5 份分片、任意 3 份可恢复，即使丢了 2 份也能找回原文件。可选密码加密，恢复时需要保留元数据文件和密码。从": {
+    "text": "Split a file across drives or cloud accounts. With a three-of-five configuration, any three shards restore the file. Keep the metadata file and any encryption password. Visit the",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "选择对应系统的版本，可用图形界面或命令行操作。": {
+    "text": "to choose your platform and use either the GUI or CLI.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "ReSoBackup 图形界面": {
+    "text": "ReSoBackup graphical interface",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "备份和恢复": {
+    "text": "Backup and recovery",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "在界面里选好源文件、输出目录和分片数量，生成后把分片分散存放。恢复时，把凑齐的分片与对应的元数据文件放在一起，再在恢复界面选中元数据。如果启用了加密，要输入备份时使用的密码。": {
+    "text": "Select the source, output folder and shard count. Store the shards separately. For recovery, gather enough shards alongside the matching metadata file and select that file in the restore view. Enter the original password if encrypted.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "用手机": {
+    "text": "On your phone,",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "打开沙漏": {
+    "text": "open Sandglass",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "，点“启用手机传感器”并授权，再慢慢倾斜手机，看看沙子往哪边流。不方便授权时，可以手动选择加速度方向和力度。若手机跑得吃力，先试 1000 粒和细砂外观。": {
+    "text": "and enable motion sensors. Tilt slowly to watch the flow. You can also set acceleration manually. On slower phones try 1,000 grains and the fine sand appearance.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "沙漏桌面界面与参数面板": {
+    "text": "Sandglass desktop controls",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "调整手感和画面": {
+    "text": "Adjusting motion and appearance",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "外观和材料可以分开选，换颜色或造型时可以保留当前沙粒，改变砂量则会重新分布。电脑上可以拖动、缩放和复位视角。如果静止时沙子往上跑，可以在传感器校准里切换读数极性。": {
+    "text": "Change appearance and material independently. Color and shape changes preserve grains while quantity changes redistribute them. Drag, zoom or reset the desktop view. Reverse sensor polarity if sand moves upward at rest.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "获取程序，解压启动后打开": {
+    "text": "to get the app. Extract and start it, then open",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "，接入兼容 OpenAI 的模型服务。想试写一篇长篇小说，可以先记下人物和设定，再生成一小批章节大纲。确认大纲后逐章试写、审阅和修改，满意后再往下写。": {
+    "text": "and connect an OpenAI-compatible service. Define characters and setting, draft a short batch of chapter outlines and review each chapter before continuing.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "章节写作与审阅界面": {
+    "text": "Chapter writing and review",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "写完一章之后": {
+    "text": "After a chapter",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "逐段修订或补上需要后文遵循的设定，再确认当前章节。已有大纲可以分批继续规划，先生成少量章节有助于检查模型的文风和人物是否写对。写完后可导出作品。": {
+    "text": "Revise passages and record continuity details before confirming the chapter. Outline in small batches to check voice and characterization early. Export your finished work.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "第一次试写": {
+    "text": "Your first draft",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "新建中文或英文项目，在配置页填写 API 地址、模型标识和 API Key，测试连接后保存。": {
+    "text": "Create a Chinese or English project, enter the API endpoint, model ID and key, test the connection and save.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "设定体裁、章节长度和叙事视角，补上主要角色和世界设定。": {
+    "text": "Choose genre, chapter length and viewpoint. Add the main characters and setting.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "在大纲页输入梗概和计划章节数。先确认这一批大纲，再去写作页生成第一章。": {
+    "text": "Enter a synopsis and chapter count. Approve the outline batch and generate chapter one in the writing view.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "各阶段的输入和示例见": {
+    "text": "For examples at each stage, see the",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "首次写作指南": {
+    "text": "first story guide",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "群管理员可以在网页面板里查看 Telegram 群的入群、禁言、封禁和广告链接等事件。机器人能提示短时间内集中入群的情况，也可接入兼容 OpenAI 的服务评估新成员资料。自托管时按": {
+    "text": "Review joins, mutes, bans and advertising links in a web dashboard. The bot can flag join floods and optionally assess profiles with an OpenAI-compatible service. Follow the",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "配置 Telegram Webhook。": {
+    "text": "to configure the Telegram webhook.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "日常怎么用": {
+    "text": "Daily monitoring",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "可以在面板里增减监控群，修改立即生效。看到异常时，先按群或事件类型筛选，再检查是单个账号发广告，还是短时间内多人入群。群内警告可选，日志默认保留七天。": {
+    "text": "Group changes take effect immediately. Filter by group or event to distinguish individual spam from a burst of joins. In-group warnings are optional. Logs are kept for seven days by default.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "批量提前或延后 ASS、SRT 字幕时，用": {
+    "text": "To shift ASS or SRT files in batches, use",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "指定偏移量，单位是毫秒。可以按时间或字幕内容选定处理范围。工具会覆盖原文件，写入时还会转为 UTF-8。建议先备份，再用": {
+    "text": "to specify milliseconds. Filter by time or subtitle text. Writes overwrite originals and convert to UTF-8. Back up first and use",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "查看哪些字幕会被修改。": {
+    "text": "to preview affected lines.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "偏移量怎么填": {
+    "text": "Choosing an offset",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "例如用": {
+    "text": "Try",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "预览整体延后半秒的效果，负值则会把字幕提前。若 GBK 或 Shift_JIS 字幕被识别成乱码，可以用": {
+    "text": "to preview a half-second delay. Negative values advance subtitles. For misread GBK or Shift_JIS text, use",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "指定原文件编码。": {
+    "text": "to specify the source encoding.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "选择 Windows、Linux 或 macOS 版本，完整解压后运行。菜单里可以分别测反应速度、瞄准和追踪，每项五轮，结果页会显示各轮成绩和中位数。做完五种测试后，可以保存整次记录，方便和下次比较。": {
+    "text": "for your Windows, Linux or macOS build. Extract the entire archive and choose a test. Each test has five rounds with individual scores and a median. Complete all five tests to save the session.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "看懂成绩": {
+    "text": "Reading the scores",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "五项分别是 2D 反应、3D 反应、连续点选、3D 瞄准和 3D 追踪。结果反映的是你和当前电脑一起完成测试时的表现，想比较两次结果，尽量使用同一块屏幕、鼠标和灵敏度。测试时可按 Esc 回菜单，成绩页按 R 重试。": {
+    "text": "The five tests cover 2D and 3D reactions, sequential clicking, 3D aim and tracking. Scores reflect both you and your setup. Keep the display, mouse and sensitivity consistent. Press Esc for the menu or R on the results screen to retry.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "测试": {
+    "text": "Test",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "操作": {
+    "text": "Action",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "2D 反应": {
+    "text": "2D reaction",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "看到颜色变化就按键或点击。": {
+    "text": "Press a key or click when the color changes.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "3D 反应": {
+    "text": "3D reaction",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "目标穿过遮挡物之间的空隙时点击。": {
+    "text": "Click as the target crosses a gap between obstacles.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "连续点选": {
+    "text": "Sequential clicking",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "按编号顺序点中圆形目标。": {
+    "text": "Click the circles in numerical order.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "3D 瞄准": {
+    "text": "3D aim",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "尽快击中出现的六个球形目标。": {
+    "text": "Hit six spherical targets as quickly as possible.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "3D 追踪": {
+    "text": "3D tracking",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "用鼠标转动视角，让准星跟住移动目标。": {
+    "text": "Move the mouse to keep the crosshair on the moving target.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "把 TCS3200 固定在屏幕前并接到 RP2040-Zero，用 Linux 上位机查看四通道波形，或做颜色变化触发测试。开始前先按": {
+    "text": "Mount the TCS3200 facing the screen and connect it to an RP2040-Zero. The Linux app displays four channels and runs color transition tests. Follow the",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "接线说明": {
+    "text": "wiring guide",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "接好硬件。模块若用 5 V 供电，OUT 到 RP2040 之间需要电平转换。软件里的颜色校准只用来对应读数和屏幕 RGB 值。": {
+    "text": "first. A module powered at 5 V requires level shifting between OUT and the RP2040. Color calibration maps readings to screen RGB values.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "Linux 上位机四通道波形界面": {
+    "text": "Four-channel waveform display on Linux",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "观察屏幕刷新": {
+    "text": "Observing screen refresh",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "固定距离和角度，关掉模块照明 LED，遮挡环境光。上位机保留最近 10 秒的红、绿、蓝和 Clear 通道波形，可以暂停并放大查看。下图是仓库中的实测例子，屏幕刷新率为 200 Hz，传感器采样率为 1633 Hz。": {
+    "text": "Keep the distance and angle fixed, turn off the illumination LEDs and block ambient light. Pause and zoom into the last ten seconds of red, green, blue and clear readings. This example uses a 200 Hz display sampled at 1,633 Hz.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "传感器在 200 Hz 屏幕前采集 UFO Test 画面": {
+    "text": "Sensor capturing UFO Test on a 200 Hz display",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "同一次采样记录的波形": {
+    "text": "Waveforms from the same recording",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "需要复现安装位置时，可以使用仓库中的 Blender 外壳模型和 KiCad 电路板文件。": {
+    "text": "The repository includes Blender enclosure models and KiCad board files to reproduce the setup.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "把机器人加入 Telegram 群并授予消息管理权限，就能限制同一成员短时间内发送过多 inline 消息。默认在 240 分钟内超过 4 条时触发限制，管理员可以用": {
+    "text": "Add the bot to a Telegram group and grant message management permissions. By default, more than four inline messages from one member in 240 minutes trigger a limit. Administrators can use",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "调整，或用": {
+    "text": "to adjust it or",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "查看说明。": {
+    "text": "for help.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "邀请或自托管": {
+    "text": "Invite or self-host",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "可以将": {
+    "text": "Invite",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "邀入群组。需要部署自己的实例时，在环境文件里填写时区和 Telegram Bot Token，再按仓库说明启动。": {
+    "text": "to your group. For self-hosting, set the time zone and Telegram bot token in the environment file and follow the repository instructions.",
+    "meta": {
+      "model": "unknown"
+    }
+  },
+  "。": {
+    "text": ".",
+    "meta": {
+      "model": "unknown"
+    }
+  }
+}
