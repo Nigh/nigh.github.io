@@ -26,6 +26,7 @@ for (const url of urls) {
     .get();
   assert.equal(links.length, 3);
   assert(links.includes(url));
+  assert.equal(links[2], links[1]);
   const switches = $('aside [data-language]');
   assert.equal(switches.length, 2);
   switches.each((_, el) => {
