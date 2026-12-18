@@ -54,10 +54,22 @@ jobs:
           path: dist
       - name: Build tecnico.cc with the same translations
         run: npm run build:beian && npm run check:site
-      - uses: actions/upload-artifact@v4
-        with:
-          name: tecnico-cc
-          path: dist/
+      - name: Publish the latest tecnico.cc release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          tar --sort=name --mtime=@0 --owner=0 --group=0 -czf tecnico-cc.tar.gz -C dist .
+          sha256sum tecnico-cc.tar.gz > tecnico-cc.sha256
+          tag="tecnico-cc-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          gh release create "$tag" --target "$(git rev-parse HEAD)" --latest \
+            --title "tecnico.cc · ${GITHUB_RUN_NUMBER}" --notes "Static site for tecnico.cc" \
+            tecnico-cc.tar.gz tecnico-cc.sha256 scripts/deploy-tecnico.sh
+          previous=$(gh release list --json tagName --jq '.[].tagName')
+          for old in $previous; do
+            if [[ $old =~ ^tecnico-cc-[0-9]+-[0-9]+$ && $old != "$tag" ]]; then
+              gh release delete "$old" --cleanup-tag --yes
+            fi
+          done
 
   deploy:
     needs: build
