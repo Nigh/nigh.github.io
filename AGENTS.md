@@ -65,7 +65,7 @@ npm run build:beian # 生产构建并注入 BEIAN（国内部署用）
 npm run format      # Prettier 格式化全部
 ```
 
-- **Node**：Astro 6 要求 `>=22.12.0`。GitHub Actions 使用 Node 22、npm ci 和 actions/upload-pages-artifact。标准构建发布到 GitHub Pages，随后复用译文构建带备案号的 tecnico-cc 制品。
+- **Node**：Astro 6 要求 `>=22.12.0`。GitHub Actions 使用 Node 22、npm ci 和 actions/upload-pages-artifact。标准构建发布到 GitHub Pages，随后复用译文构建带备案号的 tecnico-cc 制品。通过 gh 发布公开 Release，上传压缩包、校验文件和部署脚本，成功后只保留最新部署 Release 并清理旧部署标签。
 - **备案**：`BEIAN` 经 Vite `loadEnv` 注入；有值时显示在侧栏/抽屉底栏（`footer.astro`）。`dev` / `build:beian` 会设置；默认 `build` 与 GitHub Pages CI 不设置。
 - **GitHub API**：构建期用 GraphQL 拉项目生命周期年份；可选设 `GITHUB_TOKEN` / `GH_TOKEN`（CI 已注入）。无 token 或限流时 warn 并跳过年份，不阻断构建。
 
@@ -92,3 +92,5 @@ npm run format      # Prettier 格式化全部
 - Astro 的 `astro:build:done` 调用 `scripts/publish.mjs`，用 Cheerio 处理静态 HTML，生成双语页面、语言切换、canonical、hreflang、OG、Twitter、JSON-LD、robots.txt 和 sitemap.xml。新页面沿用 Layout、main 和 h1。开发环境通过 `scripts/dev-language.mjs` 复用双语渲染，缺译显示原文。桌面侧栏和移动抽屉共用 `NavFooter.astro`，GitHub 下方的 `data-language` 链接切换当前页面语言。
 - `i18n/zh.json` 保存界面汉化，`i18n/en.json` 保存中译英。master 更新后执行 `npm run translate`，机器人将含 text 和 meta.model 的 en.json 提交回 master。普通构建只读。只补缺译，模型来源供本地审核和润色，unknown 表示历史来源未记录。默认 gemini4hydrogen，必须显式配置翻译地址。每日额度 10 次，每次构建最多一次合并请求，不自动重试。配置和审核说明见 README。代码块、交互岛和 translate="no" 内容不参与机翻。禁止把密钥放入 PUBLIC\_ 变量。
 - 构建后运行 `npm run check:site` 验证链接及双语元数据。修改工作流时同步检查两种构建。
+
+- 国内站可在 Linux 上执行 `scripts/deploy-tecnico.sh`，通过 curl 匿名下载最新 Release 的 tecnico-cc.tar.gz 并核对 SHA-256，校验后切换 /aaa/bbb/ccc 软链接，旧版本保存在相邻的 ccc.releases 目录。
