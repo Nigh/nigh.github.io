@@ -16,6 +16,33 @@ const {
 <html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
+    <script define:vars={{ base }} data-language-preference>
+      const key = 'xianii.language';
+      if (location.pathname === base) {
+        const url = new URL(location.href);
+        let preferred = navigator.languages?.[0] || navigator.language || 'en';
+        try {
+          const saved = localStorage.getItem(key);
+          if (saved === 'zh-CN' || saved === 'en') preferred = saved;
+        } catch {
+          // Keep a manual switch to Chinese usable when storage is blocked.
+          if (url.searchParams.get('lang') === 'zh-CN') preferred = 'zh-CN';
+        }
+        if (!/^zh(?:-|$)/i.test(preferred)) {
+          url.pathname = base + 'en/';
+          location.replace(url);
+        }
+      }
+      document.addEventListener('click', (event) => {
+        const link = event.target.closest?.('a[data-language]');
+        if (!link) return;
+        try {
+          localStorage.setItem(key, link.hreflang);
+        } catch {
+          if (link.pathname === base) link.search = '?lang=zh-CN';
+        }
+      });
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/png" href={`${base}icon.png`} />
     <meta name="generator" content={Astro.generator} />

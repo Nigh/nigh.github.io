@@ -88,6 +88,8 @@ npm run format      # Prettier 格式化全部
 
 ### 双语发布与搜索元数据
 
+- 仅在站点根路径自动选择语言。手动选择存入当前域名 localStorage 并优先复用，否则只检查浏览器首选语言，zh 系列用中文，其余默认英文。英文和内页直链保持原语言，x-default 指向英文。
+
 - 中文源稿保持原 URL，英文用 `/en/`，两个部署都以 `https://tecnico.cc` 为规范域名。所有公开内容页（含早期笔记）均生成双语版本，旧 markdown 跳转不进 sitemap。
 - Astro 的 `astro:build:done` 调用 `scripts/publish.mjs`，用 Cheerio 处理静态 HTML，生成双语页面、语言切换、canonical、hreflang、OG、Twitter、JSON-LD、robots.txt 和 sitemap.xml。新页面沿用 Layout、main 和 h1。开发环境通过 `scripts/dev-language.mjs` 复用双语渲染，缺译显示原文。桌面侧栏和移动抽屉共用 `NavFooter.astro`，GitHub 下方的 `data-language` 链接切换当前页面语言。
 - `i18n/zh.json` 保存界面汉化，`i18n/en.json` 保存中译英。master 更新后执行 `npm run translate`，机器人将含 text 和 meta.model 的 en.json 提交回 master。普通构建只读。只补缺译，模型来源供本地审核和润色，unknown 表示历史来源未记录。默认 gemini4hydrogen，必须显式配置翻译地址。每日额度 10 次，每次构建最多一次合并请求，不自动重试。配置和审核说明见 README。代码块、交互岛和 translate="no" 内容不参与机翻。禁止把密钥放入 PUBLIC\_ 变量。

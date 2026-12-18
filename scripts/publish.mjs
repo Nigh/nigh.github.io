@@ -158,7 +158,7 @@ export function renderPage(source, path, base, english, pages) {
   for (const [hreflang, prefix] of [
     ['zh-CN', ''],
     ['en', 'en/'],
-    ['x-default', ''],
+    ['x-default', 'en/'],
   ]) {
     $('head').append(
       $('<link>').attr({
